@@ -9,6 +9,7 @@ Ez a repó a Transport Local arculati kézikönyvének egyetlen forrása. A nég
 - `components/` — komponensenként leírás (README.md) és minta (preview.html).
 - `social/`, `strategy/` — közösségi média és arculati stratégia.
 - `logok/` — a platformokon használt logók és ikonok (a Pilot `public/arculat` mappájából).
+- `sablonok/levelpapir/` — makrós Excel fejléces levélpapír (A4 álló és fekvő) és a `TL_Subsol` makró forrása.
 
 Az élő, kattintható változat: https://claude.ai/artifact/E736PxwSb9ZzS81MZJM7rY (Design System). Ha ott változik valami, ide is be kell hozni, és fordítva.
 

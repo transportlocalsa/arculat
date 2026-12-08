@@ -1,0 +1,327 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-09-22T10:55:15Z"
+ },
+ "title": "Transport Local",
+ "namespace": "TransportLocal",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Logos",
+  "Icons",
+  "Social system"
+ ],
+ "assetGroups": {
+  "Logos": {
+   "name": "Logos",
+   "tile": "l",
+   "order": [
+    "tl-emblem-color.svg",
+    "tl-emblem-reverse.svg",
+    "tl-emblem-on-green.svg",
+    "tl-emblem-black.svg",
+    "tl-emblem-white.svg",
+    "tl-app-icon.svg"
+   ],
+   "files": {
+    "tl-app-icon.svg": {
+     "name": "tl-app-icon.svg",
+     "blob": "9f5aad9f276e2dee2077a5deb13ec52d",
+     "size": 1883,
+     "type": "image/svg+xml"
+    },
+    "tl-emblem-black.svg": {
+     "name": "tl-emblem-black.svg",
+     "blob": "91141468276d8b7c050899ee683b83af",
+     "size": 1790,
+     "type": "image/svg+xml"
+    },
+    "tl-emblem-color.svg": {
+     "name": "tl-emblem-color.svg",
+     "blob": "6ca09103733e0eeb1c2cc1f6d2082391",
+     "size": 1790,
+     "type": "image/svg+xml"
+    },
+    "tl-emblem-on-green.svg": {
+     "name": "tl-emblem-on-green.svg",
+     "blob": "8da6d14eec28bdc93befa58d3358e7db",
+     "size": 1796,
+     "type": "image/svg+xml"
+    },
+    "tl-emblem-reverse.svg": {
+     "name": "tl-emblem-reverse.svg",
+     "blob": "e5fb26a4be99142db846ea63ae23b52e",
+     "size": 1794,
+     "type": "image/svg+xml"
+    },
+    "tl-emblem-white.svg": {
+     "name": "tl-emblem-white.svg",
+     "blob": "e739ff9491ea88682816991490b461b1",
+     "size": 1790,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Icons": {
+   "name": "Icons",
+   "tile": "s",
+   "order": [
+    "tl-icon-check.svg",
+    "tl-icon-clock.svg",
+    "tl-icon-alert.svg",
+    "tl-icon-info.svg",
+    "tl-icon-detour.svg",
+    "tl-icon-live.svg",
+    "tl-icon-bus.svg",
+    "tl-icon-stop.svg",
+    "tl-icon-ticket.svg",
+    "tl-icon-walk.svg",
+    "tl-icon-arrow.svg",
+    "tl-icon-accessible.svg"
+   ],
+   "files": {
+    "tl-icon-accessible.svg": {
+     "name": "tl-icon-accessible.svg",
+     "blob": "dfb6e7f62002e8a2a4ca36f5cdbbc7a1",
+     "size": 388,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-alert.svg": {
+     "name": "tl-icon-alert.svg",
+     "blob": "e29e8173fb0f5913533a11398b702c77",
+     "size": 336,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-arrow.svg": {
+     "name": "tl-icon-arrow.svg",
+     "blob": "76c893b554ca71b145810c13b0151050",
+     "size": 251,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-bus.svg": {
+     "name": "tl-icon-bus.svg",
+     "blob": "64aad781277406fa75be6cd939a7b0b3",
+     "size": 427,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-check.svg": {
+     "name": "tl-icon-check.svg",
+     "blob": "8b63c034814c3f128fa3310b1c2e1acb",
+     "size": 288,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-clock.svg": {
+     "name": "tl-icon-clock.svg",
+     "blob": "a5d2e8fecaa4873396e63ee6e7389561",
+     "size": 280,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-detour.svg": {
+     "name": "tl-icon-detour.svg",
+     "blob": "42269ef950c9af6d2ab733c2361351a7",
+     "size": 287,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-info.svg": {
+     "name": "tl-icon-info.svg",
+     "blob": "6cb0388c42a627e51ea42218cc2afc23",
+     "size": 332,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-live.svg": {
+     "name": "tl-icon-live.svg",
+     "blob": "26e7231141e59f82f3d15b2cf69045b4",
+     "size": 367,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-stop.svg": {
+     "name": "tl-icon-stop.svg",
+     "blob": "06416e3731c765e764dd37e44cf36786",
+     "size": 317,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-ticket.svg": {
+     "name": "tl-icon-ticket.svg",
+     "blob": "5c25db4b1a23802f515be86ac8571a9a",
+     "size": 343,
+     "type": "image/svg+xml"
+    },
+    "tl-icon-walk.svg": {
+     "name": "tl-icon-walk.svg",
+     "blob": "f8d3442761e79e8ec27e7d64e10fb8b6",
+     "size": 392,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Social system": {
+   "name": "Social system",
+   "tile": "l",
+   "order": [
+    "tl-social-01-mixed-feed-contact.jpg",
+    "tl-social-02-mixed-feed-grid.jpg",
+    "tl-social-03-mobile-readability.jpg",
+    "tl-social-04-statement-master.jpg",
+    "tl-social-05-reel-components.jpg",
+    "tl-social-06-reel-modes.jpg",
+    "tl-social-07-reel-covers.jpg",
+    "tl-social-08-reel-safe-zones.jpg",
+    "tl-social-09-carousel-documentary.jpg",
+    "tl-social-10-carousel-paper.jpg",
+    "tl-social-11-carousel-structured.jpg",
+    "tl-social-12-carousel-rhythm.jpg",
+    "tl-social-13-carousel-grammar.jpg",
+    "tl-social-14-data-master.jpg",
+    "tl-social-15-practical-info.jpg",
+    "tl-social-16-personal-author.jpg",
+    "tl-social-17-stress-statement.jpg",
+    "tl-social-18-stress-reel-v3.jpg",
+    "tl-social-19-stress-carousel-v3.jpg",
+    "tl-social-20-stress-data-v3.jpg",
+    "tl-social-21-before-after-fixes.jpg"
+   ],
+   "files": {
+    "tl-social-01-mixed-feed-contact.jpg": {
+     "name": "tl-social-01-mixed-feed-contact.jpg",
+     "blob": "c9e8ba0d0517b114c17013e7445be9da",
+     "size": 417096,
+     "type": "image/jpeg"
+    },
+    "tl-social-02-mixed-feed-grid.jpg": {
+     "name": "tl-social-02-mixed-feed-grid.jpg",
+     "blob": "60065fc5dfcb9137f96d5e155560b697",
+     "size": 1100719,
+     "type": "image/jpeg"
+    },
+    "tl-social-03-mobile-readability.jpg": {
+     "name": "tl-social-03-mobile-readability.jpg",
+     "blob": "c213e1a66002c1bd30701f5f63d493f6",
+     "size": 1125948,
+     "type": "image/jpeg"
+    },
+    "tl-social-04-statement-master.jpg": {
+     "name": "tl-social-04-statement-master.jpg",
+     "blob": "0ede19c42e2437c3b3e50f8913b9f89f",
+     "size": 368171,
+     "type": "image/jpeg"
+    },
+    "tl-social-05-reel-components.jpg": {
+     "name": "tl-social-05-reel-components.jpg",
+     "blob": "b5d7deb3de41d1af566f43b5d8654ca1",
+     "size": 556449,
+     "type": "image/jpeg"
+    },
+    "tl-social-06-reel-modes.jpg": {
+     "name": "tl-social-06-reel-modes.jpg",
+     "blob": "a65689d90491a43c9d361e4514887dbe",
+     "size": 337620,
+     "type": "image/jpeg"
+    },
+    "tl-social-07-reel-covers.jpg": {
+     "name": "tl-social-07-reel-covers.jpg",
+     "blob": "9fa0cf3f6a5209f3ad931e7a8ce640ef",
+     "size": 346075,
+     "type": "image/jpeg"
+    },
+    "tl-social-08-reel-safe-zones.jpg": {
+     "name": "tl-social-08-reel-safe-zones.jpg",
+     "blob": "79eb6c39b3f79749795968b1b112a25c",
+     "size": 5036116,
+     "type": "image/jpeg"
+    },
+    "tl-social-09-carousel-documentary.jpg": {
+     "name": "tl-social-09-carousel-documentary.jpg",
+     "blob": "db05f8636522b8c6ff0d306f395d5e20",
+     "size": 191722,
+     "type": "image/jpeg"
+    },
+    "tl-social-10-carousel-paper.jpg": {
+     "name": "tl-social-10-carousel-paper.jpg",
+     "blob": "e3dd686d59047d1cad7b7c0ba86d642c",
+     "size": 148216,
+     "type": "image/jpeg"
+    },
+    "tl-social-11-carousel-structured.jpg": {
+     "name": "tl-social-11-carousel-structured.jpg",
+     "blob": "4ab2fda00345aab315a90c3e1c8d217a",
+     "size": 158694,
+     "type": "image/jpeg"
+    },
+    "tl-social-12-carousel-rhythm.jpg": {
+     "name": "tl-social-12-carousel-rhythm.jpg",
+     "blob": "92bd5bda80b8019950fa532c8f01b038",
+     "size": 179164,
+     "type": "image/jpeg"
+    },
+    "tl-social-13-carousel-grammar.jpg": {
+     "name": "tl-social-13-carousel-grammar.jpg",
+     "blob": "4d5b95b06841188a371086ebdd61195f",
+     "size": 1003968,
+     "type": "image/jpeg"
+    },
+    "tl-social-14-data-master.jpg": {
+     "name": "tl-social-14-data-master.jpg",
+     "blob": "f7a31e73cd44e3490eb5e3ef1527b1ba",
+     "size": 326037,
+     "type": "image/jpeg"
+    },
+    "tl-social-15-practical-info.jpg": {
+     "name": "tl-social-15-practical-info.jpg",
+     "blob": "2caedf1e29515f14c3437ae9f0ebf381",
+     "size": 249703,
+     "type": "image/jpeg"
+    },
+    "tl-social-16-personal-author.jpg": {
+     "name": "tl-social-16-personal-author.jpg",
+     "blob": "7648767b094f6d8bd3189890f256f069",
+     "size": 189717,
+     "type": "image/jpeg"
+    },
+    "tl-social-17-stress-statement.jpg": {
+     "name": "tl-social-17-stress-statement.jpg",
+     "blob": "a51e4448c2298731b75654e583143d95",
+     "size": 259454,
+     "type": "image/jpeg"
+    },
+    "tl-social-18-stress-reel-v3.jpg": {
+     "name": "tl-social-18-stress-reel-v3.jpg",
+     "blob": "fda189c63da0a6ca015942d557762a53",
+     "size": 277262,
+     "type": "image/jpeg"
+    },
+    "tl-social-19-stress-carousel-v3.jpg": {
+     "name": "tl-social-19-stress-carousel-v3.jpg",
+     "blob": "96639f941c58fbae1a352eec8854a1f8",
+     "size": 306383,
+     "type": "image/jpeg"
+    },
+    "tl-social-20-stress-data-v3.jpg": {
+     "name": "tl-social-20-stress-data-v3.jpg",
+     "blob": "95fd967735ddccbda9181f3e0f3f3c93",
+     "size": 472437,
+     "type": "image/jpeg"
+    },
+    "tl-social-21-before-after-fixes.jpg": {
+     "name": "tl-social-21-before-after-fixes.jpg",
+     "blob": "08f1fd66dac6b747500b14522211b7b8",
+     "size": 956294,
+     "type": "image/jpeg"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Portik",
+  "at": "2026-09-29T17:30:00Z",
+  "via": "Claude (Cowork)",
+  "note": "Print sizes gain a letterhead row set (subject 16 pt, body and addressee 12 pt with 1.6 leading, head contacts 10 pt, field labels and footer 9 pt) and two rules the table had let drift apart: the floor is a legibility minimum and never sets hierarchy - a heading is never smaller than its body, which the brand book's own table had allowed - and nothing printed goes under 9 pt, the point where our three faces reach the 2.3 mm cap height the audience factor requires."
+ }
+}

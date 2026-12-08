@@ -1,0 +1,1109 @@
+{
+ "v": 3,
+ "attachments": {},
+ "boards": {
+  "Adat.dc.html": {
+   "h": 1350,
+   "title": "Nagy szám",
+   "w": 1080,
+   "x": 0,
+   "y": 8750
+  },
+  "AdatArany.dc.html": {
+   "h": 1350,
+   "title": "Arány",
+   "w": 1080,
+   "x": 1160,
+   "y": 8750
+  },
+  "AdatNegyzet.dc.html": {
+   "h": 1080,
+   "title": "Adat — négyzet",
+   "w": 1080,
+   "x": 1160,
+   "y": 10500
+  },
+  "AdatRangsor.dc.html": {
+   "h": 1350,
+   "title": "Rangsor",
+   "w": 1080,
+   "x": 4640,
+   "y": 8750
+  },
+  "AdatSavok.dc.html": {
+   "h": 1350,
+   "title": "Sávok",
+   "w": 1080,
+   "x": 2320,
+   "y": 8750
+  },
+  "AdatValtozas.dc.html": {
+   "h": 1350,
+   "title": "Előtte — utána",
+   "w": 1080,
+   "x": 3480,
+   "y": 8750
+  },
+  "Allas.dc.html": {
+   "h": 1350,
+   "title": "Álláshirdetés",
+   "w": 1080,
+   "x": 3480,
+   "y": 7000
+  },
+  "AllitasNegyzet.dc.html": {
+   "h": 1080,
+   "title": "Állítás — négyzet",
+   "w": 1080,
+   "x": 0,
+   "y": 10500
+  },
+  "Artboard-9z0j.dc.html": {
+   "h": 600,
+   "page": "page-a7id7o",
+   "title": "Artboard 1",
+   "w": 800,
+   "x": 0,
+   "y": 0
+  },
+  "Dokumentumok.dc.html": {
+   "h": 1350,
+   "title": "Iratok a bérlethez",
+   "w": 1080,
+   "x": 1160,
+   "y": 1750
+  },
+  "FBborito.dc.html": {
+   "h": 624,
+   "title": "Facebook-borító",
+   "w": 1640,
+   "x": 0,
+   "y": 16620
+  },
+  "FadeAdat.dc.html": {
+   "h": 1350,
+   "title": "Adat a fotón — átúszó",
+   "w": 1080,
+   "x": 3480,
+   "y": 18460
+  },
+  "FadeAllitas.dc.html": {
+   "h": 1350,
+   "title": "Fotós állítás — átúszó",
+   "w": 1080,
+   "x": 0,
+   "y": 18460
+  },
+  "FadeFejlec.dc.html": {
+   "h": 1350,
+   "title": "Fejléc a fotón — felülről",
+   "w": 1080,
+   "x": 1160,
+   "y": 18460
+  },
+  "FadeIdezet.dc.html": {
+   "h": 1350,
+   "title": "Idézet a fotón — átúszó",
+   "w": 1080,
+   "x": 2320,
+   "y": 18460
+  },
+  "FadeNegyzet.dc.html": {
+   "h": 1080,
+   "title": "Négyzet — átúszó",
+   "w": 1080,
+   "x": 4640,
+   "y": 18460
+  },
+  "FadeSztori.dc.html": {
+   "h": 1920,
+   "title": "Sztori — átúszó",
+   "w": 1080,
+   "x": 5800,
+   "y": 18460
+  },
+  "FejlecAlairas.dc.html": {
+   "h": 1560,
+   "page": "nyomtatvany",
+   "title": "Aláírások — egy, két, három aláíró",
+   "w": 1240,
+   "x": 3960,
+   "y": 0
+  },
+  "FejlecHU.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Fejléces lap — magyar",
+   "w": 1240,
+   "x": 1320,
+   "y": 0
+  },
+  "FejlecKet.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Fejléces lap — kétnyelvű",
+   "w": 1240,
+   "x": 2640,
+   "y": 0
+  },
+  "FejlecRO.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Fejléces lap — román",
+   "w": 1240,
+   "x": 0,
+   "y": 0
+  },
+  "Foto.dc.html": {
+   "h": 1350,
+   "title": "Állítás — fotóval",
+   "w": 1080,
+   "x": 2320,
+   "y": 3500
+  },
+  "Hatarido.dc.html": {
+   "h": 1350,
+   "title": "Határidő",
+   "w": 1080,
+   "x": 2320,
+   "y": 1750
+  },
+  "Helyesbites.dc.html": {
+   "h": 1350,
+   "title": "Pontosítás",
+   "w": 1080,
+   "x": 4640,
+   "y": 3500
+  },
+  "Helyreall.dc.html": {
+   "h": 1350,
+   "title": "Újraindult a közlekedés",
+   "w": 1080,
+   "x": 1160,
+   "y": 0
+  },
+  "Hogyan.dc.html": {
+   "h": 1350,
+   "title": "Útmutató — borító",
+   "w": 1080,
+   "x": 4640,
+   "y": 1750
+  },
+  "Idezet.dc.html": {
+   "h": 1350,
+   "title": "Idézet",
+   "w": 1080,
+   "x": 2320,
+   "y": 7000
+  },
+  "Illem.dc.html": {
+   "h": 1350,
+   "title": "Utazási illem",
+   "w": 1080,
+   "x": 3480,
+   "y": 1750
+  },
+  "Jegyek.dc.html": {
+   "h": 1350,
+   "title": "A jegy három lépésben",
+   "w": 1080,
+   "x": 0,
+   "y": 1750
+  },
+  "KaruszelBorito.dc.html": {
+   "h": 1350,
+   "title": "Borító",
+   "w": 1080,
+   "x": 0,
+   "y": 5250
+  },
+  "KaruszelLepes.dc.html": {
+   "h": 1350,
+   "title": "Belső dia",
+   "w": 1080,
+   "x": 1160,
+   "y": 5250
+  },
+  "KaruszelTabla.dc.html": {
+   "h": 1350,
+   "title": "Táblázatos dia",
+   "w": 1080,
+   "x": 2320,
+   "y": 5250
+  },
+  "KaruszelZaro.dc.html": {
+   "h": 1350,
+   "title": "Záró dia",
+   "w": 1080,
+   "x": 3480,
+   "y": 5250
+  },
+  "Kijelzo.dc.html": {
+   "h": 720,
+   "title": "Megállói kijelző",
+   "w": 1280,
+   "x": 4320,
+   "y": 10500
+  },
+  "KonyvAkadaly.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "18 — Akadálymentesség",
+   "w": 1240,
+   "x": 22440,
+   "y": 0
+  },
+  "KonyvAlapelvek.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "3 — Alapelvek",
+   "w": 1240,
+   "x": 2640,
+   "y": 0
+  },
+  "KonyvAllapot.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "7 — Állapotszínek",
+   "w": 1240,
+   "x": 7920,
+   "y": 0
+  },
+  "KonyvAtmenet.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "11 — Színátmenetek",
+   "w": 1240,
+   "x": 13200,
+   "y": 0
+  },
+  "KonyvBetuk.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "8 — Betűk",
+   "w": 1240,
+   "x": 9240,
+   "y": 0
+  },
+  "KonyvBetumeret.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "9 — Betűméretek",
+   "w": 1240,
+   "x": 10560,
+   "y": 0
+  },
+  "KonyvBorito.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "Borító",
+   "w": 1240,
+   "x": 0,
+   "y": 0
+  },
+  "KonyvFelulet.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "13 — Felületi nyelv",
+   "w": 1240,
+   "x": 15840,
+   "y": 0
+  },
+  "KonyvFoto.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "14 — Fotó",
+   "w": 1240,
+   "x": 17160,
+   "y": 0
+  },
+  "KonyvHang.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "17 — A hang",
+   "w": 1240,
+   "x": 21120,
+   "y": 0
+  },
+  "KonyvJelveny.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "4 — A jelvény",
+   "w": 1240,
+   "x": 3960,
+   "y": 0
+  },
+  "KonyvJelvenyNyelv.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "5 — A jelvény nyelvenként",
+   "w": 1240,
+   "x": 5280,
+   "y": 0
+  },
+  "KonyvKetNyelv.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "10 — Két nyelv",
+   "w": 1240,
+   "x": 11880,
+   "y": 0
+  },
+  "KonyvMinta.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "12 — Háttérminták",
+   "w": 1240,
+   "x": 14520,
+   "y": 0
+  },
+  "KonyvSocial.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "15 — Social rendszer",
+   "w": 1240,
+   "x": 18480,
+   "y": 0
+  },
+  "KonyvSotet.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "19 — Sötét téma",
+   "w": 1240,
+   "x": 23760,
+   "y": 0
+  },
+  "KonyvSzinek.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "6 — Színek",
+   "w": 1240,
+   "x": 6600,
+   "y": 0
+  },
+  "KonyvTartalom.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "2 — Tartalom",
+   "w": 1240,
+   "x": 1320,
+   "y": 0
+  },
+  "KonyvWeb.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "16 — Weboldal",
+   "w": 1240,
+   "x": 19800,
+   "y": 0
+  },
+  "KonyvZaro.dc.html": {
+   "h": 1754,
+   "page": "book",
+   "title": "Zárólap",
+   "w": 1240,
+   "x": 25080,
+   "y": 0
+  },
+  "Kozerdek.dc.html": {
+   "h": 1350,
+   "title": "Közérdekű kérdés",
+   "w": 1080,
+   "x": 3480,
+   "y": 3500
+  },
+  "Kulisszak.dc.html": {
+   "h": 1350,
+   "title": "Kulisszák",
+   "w": 1080,
+   "x": 1160,
+   "y": 7000
+  },
+  "Logo2HU.dc.html": {
+   "h": 1240,
+   "page": "logo",
+   "title": "A jel vezet — magyar",
+   "w": 1120,
+   "x": 3040,
+   "y": 0
+  },
+  "Logo2RO.dc.html": {
+   "h": 1240,
+   "page": "logo",
+   "title": "A jel vezet — román",
+   "w": 1120,
+   "x": 1840,
+   "y": 0
+  },
+  "LogoVegleges.dc.html": {
+   "h": 1760,
+   "page": "logo",
+   "title": "A jelvény — végleges",
+   "w": 1120,
+   "x": 0,
+   "y": 0
+  },
+  "Main.dc.html": {
+   "h": 1350,
+   "title": "Állítás — sötét",
+   "w": 1080,
+   "x": 0,
+   "y": 3500
+  },
+  "MenetrendValt.dc.html": {
+   "h": 1350,
+   "title": "Menetrendváltozás (ADI)",
+   "w": 1080,
+   "x": 3480,
+   "y": 0
+  },
+  "Portre.dc.html": {
+   "h": 1350,
+   "title": "Portré",
+   "w": 1080,
+   "x": 0,
+   "y": 7000
+  },
+  "Poszt.dc.html": {
+   "h": 1350,
+   "title": "Állítás — papír",
+   "w": 1080,
+   "x": 1160,
+   "y": 3500
+  },
+  "ReelBemutat.dc.html": {
+   "h": 1920,
+   "title": "Reel — alsó harmad",
+   "w": 1080,
+   "x": 3480,
+   "y": 14300
+  },
+  "ReelFelirat.dc.html": {
+   "h": 1920,
+   "title": "Reel — feliratsáv",
+   "w": 1080,
+   "x": 0,
+   "y": 14300
+  },
+  "ReelFeliratBeszelo.dc.html": {
+   "h": 1920,
+   "title": "Reel — beszélő + felirat",
+   "w": 1080,
+   "x": 2320,
+   "y": 14300
+  },
+  "ReelFeliratKet.dc.html": {
+   "h": 1920,
+   "title": "Reel — kétsoros felirat",
+   "w": 1080,
+   "x": 1160,
+   "y": 14300
+  },
+  "ReelForras.dc.html": {
+   "h": 1920,
+   "title": "Reel — forráskártya",
+   "w": 1080,
+   "x": 4640,
+   "y": 14300
+  },
+  "ReelHook.dc.html": {
+   "h": 1920,
+   "title": "Reel — nyitókép",
+   "w": 1080,
+   "x": 4640,
+   "y": 11980
+  },
+  "ReelOutro.dc.html": {
+   "h": 1920,
+   "title": "Reel — zárókép",
+   "w": 1080,
+   "x": 5800,
+   "y": 14300
+  },
+  "ReelSavterkep.dc.html": {
+   "h": 1920,
+   "title": "Reel — sávtérkép",
+   "w": 1080,
+   "x": 6960,
+   "y": 14300
+  },
+  "SocMinta.dc.html": {
+   "h": 3160,
+   "title": "Minta a háttérben — sötét és világos alapon",
+   "w": 4596,
+   "x": 0,
+   "y": 21260
+  },
+  "StoriEmlekezteto.dc.html": {
+   "h": 1920,
+   "title": "Sztori — emlékeztető",
+   "w": 1080,
+   "x": 1160,
+   "y": 11980
+  },
+  "StoriKerdes.dc.html": {
+   "h": 1920,
+   "title": "Sztori — kérdés",
+   "w": 1080,
+   "x": 2320,
+   "y": 11980
+  },
+  "StoriLink.dc.html": {
+   "h": 1920,
+   "title": "Sztori — link",
+   "w": 1080,
+   "x": 3480,
+   "y": 11980
+  },
+  "Szelesvasznu.dc.html": {
+   "h": 1080,
+   "title": "Szélesvásznú (RO)",
+   "w": 1920,
+   "x": 2320,
+   "y": 10500
+  },
+  "Sztori.dc.html": {
+   "h": 1920,
+   "title": "Sztori — borító",
+   "w": 1080,
+   "x": 0,
+   "y": 11980
+  },
+  "Tereles.dc.html": {
+   "h": 1350,
+   "title": "Tervezett terelés",
+   "w": 1080,
+   "x": 2320,
+   "y": 0
+  },
+  "UiAlkalmazva.dc.html": {
+   "h": 880,
+   "page": "ui",
+   "title": "Alkalmazva — ROTA heti terv az új nyelven",
+   "w": 1440,
+   "x": 3040,
+   "y": 0
+  },
+  "UiAudit.dc.html": {
+   "h": 1190,
+   "page": "ui",
+   "title": "Ami most van — a két vizuális nyelv",
+   "w": 1440,
+   "x": 0,
+   "y": 0
+  },
+  "UiGombok.dc.html": {
+   "h": 1280,
+   "page": "ui",
+   "title": "Gombkészletek — tömör, kontúros, kitöltött",
+   "w": 1440,
+   "x": 4560,
+   "y": 0
+  },
+  "UiSotet.dc.html": {
+   "h": 1200,
+   "page": "ui",
+   "title": "Sötét téma — amit a mérés talált",
+   "w": 1440,
+   "x": 6080,
+   "y": 0
+  },
+  "UiSzintezis.dc.html": {
+   "h": 2640,
+   "page": "ui",
+   "title": "A szintézis — a véglegesített felületi nyelv",
+   "w": 1440,
+   "x": 1520,
+   "y": 0
+  },
+  "Unnep.dc.html": {
+   "h": 1350,
+   "title": "Ünnepi köszöntés",
+   "w": 1080,
+   "x": 4640,
+   "y": 7000
+  },
+  "UnnepiMenetrend.dc.html": {
+   "h": 1350,
+   "title": "Ünnepi menetrend",
+   "w": 1080,
+   "x": 4640,
+   "y": 0
+  },
+  "WebFooldal.dc.html": {
+   "h": 2360,
+   "page": "web",
+   "title": "Főoldal — javasolt",
+   "w": 1440,
+   "x": 1520,
+   "y": 0
+  },
+  "WebFooldalElotte.dc.html": {
+   "h": 2305,
+   "page": "web",
+   "title": "Főoldal — a mostani",
+   "w": 1440,
+   "x": 0,
+   "y": 0
+  },
+  "WebFooldalTelefon.dc.html": {
+   "h": 2448,
+   "page": "web",
+   "title": "Főoldal — telefon, javasolt",
+   "w": 390,
+   "x": 3040,
+   "y": 0
+  },
+  "YTcsatorna.dc.html": {
+   "h": 1440,
+   "title": "YouTube-csatornakép",
+   "w": 2560,
+   "x": 4440,
+   "y": 16620
+  },
+  "YTelonezet.dc.html": {
+   "h": 720,
+   "title": "YouTube-előnézet — román",
+   "w": 1280,
+   "x": 1720,
+   "y": 16620
+  },
+  "YTelonezetHU.dc.html": {
+   "h": 720,
+   "title": "YouTube-előnézet — magyar",
+   "w": 1280,
+   "x": 3080,
+   "y": 16620
+  },
+  "Zavar.dc.html": {
+   "h": 1350,
+   "title": "Forgalmi zavar most",
+   "w": 1080,
+   "x": 0,
+   "y": 0
+  },
+  "ReelOutroJelvenyB.dc.html": {
+   "h": 1920,
+   "title": "Reel — zárókép jelvénnyel",
+   "w": 1080,
+   "x": 8120,
+   "y": 14300
+  },
+  "KimutatasFelev1.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Kimutatás — 1. oldal",
+   "w": 1240,
+   "x": 5280,
+   "y": 0
+  },
+  "KimutatasFelev2.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Kimutatás — 2. oldal",
+   "w": 1240,
+   "x": 6600,
+   "y": 0
+  },
+  "KimutatasHU.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Kimutatás — egy oldal, magyarul",
+   "w": 1240,
+   "x": 7920,
+   "y": 0
+  },
+  "KimutatasRO.dc.html": {
+   "h": 1754,
+   "page": "nyomtatvany",
+   "title": "Raport — o pagină, în română",
+   "w": 1240,
+   "x": 9240,
+   "y": 0
+  },
+  "ReelHookAkadalyA.dc.html": {
+   "h": 1920,
+   "title": "Reel nyitókép — A, kérdés",
+   "w": 1080,
+   "x": 10440,
+   "y": 14300
+  },
+  "ReelHookAkadalyB.dc.html": {
+   "h": 1920,
+   "title": "Reel nyitókép — B, állítás",
+   "w": 1080,
+   "x": 11600,
+   "y": 14300
+  },
+  "ReelCover.dc.html": {
+   "x": 5800,
+   "y": 11980,
+   "w": 1080,
+   "h": 1920,
+   "title": "Reel — cover a videó fölé (átlátszó)"
+  },
+  "LevelRovid.dc.html": {
+   "h": 1754,
+   "page": "level",
+   "title": "Levél — rövid, 2 aláíró",
+   "w": 1240,
+   "x": 0,
+   "y": 0
+  },
+  "LevelHosszu1.dc.html": {
+   "h": 1754,
+   "page": "level",
+   "title": "Levél — hosszú, 1. oldal",
+   "w": 1240,
+   "x": 1340,
+   "y": 0
+  },
+  "LevelHosszu2.dc.html": {
+   "h": 1754,
+   "page": "level",
+   "title": "Levél — hosszú, 2. oldal (folytató)",
+   "w": 1240,
+   "x": 2680,
+   "y": 0
+  },
+  "LevelEgyoldalas.dc.html": {
+   "h": 1754,
+   "page": "level",
+   "title": "Levél — egy oldalon (1.1)",
+   "w": 1240,
+   "x": 4020,
+   "y": 0
+  }
+ },
+ "createdOnFiles": {
+  "at": "2026-09-23T06:20:00Z",
+  "v": 1
+ },
+ "designSystems": [
+  {
+   "artifact": "https://claude.ai/artifact/8Zy79fvScEuqVhC5s736wq",
+   "copiedAt": "2026-09-28T18:15:00Z",
+   "namespace": "transportlocal",
+   "title": "Transport Local",
+   "version": null
+  }
+ ],
+ "launch": {
+  "view": "canvas"
+ },
+ "notes": {
+  "bookcim": {
+   "kind": "title1",
+   "maxW": 8000,
+   "page": "book",
+   "text": "Márkakönyv — A4 oldalak",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "info": {
+   "fill": "blue",
+   "text": "Végleges betűrendszer: Plus Jakarta Sans (a mondat) · Instrument Sans (tájékoztatás, hosszú neveken a keskeny vágata) · Reddit Mono (szám, idő, dátum, kód, forrás). Mindhárom ingyenes (OFL), a Google betűtárából töltődik. A számok példaadatok, amíg nincs ellenőrzött forrás — ezt az EXEMPLU · PÉLDA sor jelzi.",
+   "w": 720,
+   "x": 0,
+   "y": 20580
+  },
+  "logocim": {
+   "kind": "title1",
+   "maxW": 4160,
+   "page": "logo",
+   "text": "Logó — a végleges jelvény",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "logoveg": {
+   "fill": "green",
+   "page": "logo",
+   "text": "VÉGLEGES — 2026.09.27.\n\nFELIRAT: Transport Local / Közszállítási Vállalat. Semmi más — se városnév, se leírás.\n\nEZ A KÉTNYELVŰ EGYÜTTESRE IGAZ. A külön román és a külön magyar változat viseli a városnevet (Târgu Mureș / Marosvásárhely) — technikai betűvel, csupa nagybetűvel, a cégnév felső sorával egyező szélességben.\n\nCSUPA NAGYBETŰ. Plus Jakarta Sans 800, ÁLLÓ.\n\nBetűköz 0,03em, sortáv 1,3.\n\nKÉT ALAPVÁLTOZAT: vízszintes (balra zárva) és álló (középre).\n\nARÁNY: 84 pixeles jelhez 13 pontos felirat — a betűméret a jel átmérőjének 15,5%-a, a hézag 23,8%-a. Ez az arány minden méretben ugyanez.\n\nA KÉT NYELV EGYENRANGÚ: azonos méret, azonos betűköz. Tilos az egyiket nagyobbra venni vagy másképp ritkítani.\n\n58 pixeles jel alatt nincs felirat — a jel megy egyedül.\n\nTILOS: megdönteni, zöld szövegszín, a két név sorrendjét cserélni.",
+   "w": 560,
+   "x": 1200,
+   "y": 0
+  },
+  "nyomtcim": {
+   "kind": "title1",
+   "maxW": 4000,
+   "page": "nyomtatvany",
+   "text": "Fejléces lapok — A4",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "r0": {
+   "kind": "title1",
+   "maxW": 5720,
+   "text": "Szolgálati — ami történik",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "r1": {
+   "kind": "title1",
+   "maxW": 5720,
+   "text": "Gyakorlati — amit tenni kell",
+   "w": 240,
+   "x": 0,
+   "y": 1490
+  },
+  "r10": {
+   "kind": "title1",
+   "maxW": 6880,
+   "text": "Átúszó sötétítés — fotós lapok",
+   "w": 240,
+   "x": 0,
+   "y": 18200
+  },
+  "r11": {
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "web",
+   "text": "Weboldal — a mostani és a javasolt",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "r12": {
+   "kind": "title1",
+   "maxW": 4596,
+   "text": "Minta a háttérben — próba",
+   "w": 240,
+   "x": 0,
+   "y": 21000
+  },
+  "r2": {
+   "kind": "title1",
+   "maxW": 5720,
+   "text": "Állítás — ahogy megszólalunk",
+   "w": 240,
+   "x": 0,
+   "y": 3240
+  },
+  "r3": {
+   "kind": "title1",
+   "maxW": 4560,
+   "text": "Karusszel — magyarázat",
+   "w": 240,
+   "x": 0,
+   "y": 4990
+  },
+  "r4": {
+   "kind": "title1",
+   "maxW": 5720,
+   "text": "Emberek és háttér",
+   "w": 240,
+   "x": 0,
+   "y": 6740
+  },
+  "r5": {
+   "kind": "title1",
+   "maxW": 5720,
+   "text": "Adat — számok",
+   "w": 240,
+   "x": 0,
+   "y": 8490
+  },
+  "r6": {
+   "kind": "title1",
+   "maxW": 5600,
+   "text": "Más formátumok",
+   "w": 240,
+   "x": 0,
+   "y": 10240
+  },
+  "r7": {
+   "kind": "title1",
+   "maxW": 6880,
+   "text": "Sztori és reel",
+   "w": 240,
+   "x": 0,
+   "y": 11720
+  },
+  "r8": {
+   "kind": "title1",
+   "maxW": 8000,
+   "text": "Reel — felirat és képkockák",
+   "w": 240,
+   "x": 0,
+   "y": 14040
+  },
+  "r9": {
+   "kind": "title1",
+   "maxW": 7000,
+   "text": "Borítók és előnézetek",
+   "w": 240,
+   "x": 0,
+   "y": 16360
+  },
+  "uicim": {
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "ui",
+   "text": "Felület — a három rendszer vizuális nyelve, és a szintézis",
+   "w": 240,
+   "x": 0,
+   "y": -260
+  },
+  "uiinfo": {
+   "fill": "green",
+   "page": "ui",
+   "text": "A SZINTÉZIS — 2026.09.27.\n\nA mérés: az élő weboldal és a ROTA ugyanaz a nyelv (#032f62, 22 px sarok, 0 12px 28px árnyék, egy betű). A panaszkezelő és az új weboldalterv a másik (#122e60, 12 px, árnyék nélkül, három betű).\n\nÖT SZABÁLY:\n1. A mélységnek dolga van — a tartalom nem vet árnyékot. Egyetlen árnyék az egész rendszerben, és csak azon, ami tényleg lebeg: 0 16px 40px rgba(11,26,54,.12).\n2. A sarok a mérethez igazodik, nem a nevéhez: 72 px alatt 8 · 72 px felett 16 · állapotcímke és pont teljes · kifutó sáv, táblázat, vonal 0. A social lapon minden érték 2,8-szeres — 24 és 44.\n3. Vonal, nem doboz. A táblázatnak nincs rácsa, nincs kerete, nincs csíkozása.\n4. A zöld jel, nem felület. Szövegszínként fehér alapon tilos.\n5. A szám külön betű, egyenlő szélességű számjegyekkel.\n\nVEZÉRLŐ MAGASSÁG: 48 alap · 40 sűrű, csak egérrel · 32 soron belül. Érintésre 44 a minimum.\n\nFÓKUSZ: 3 px gyűrű, 2 px rés, márkakék; sötéten zöld.\n\nÚJ SZÍNPÁR: figyelem — #fdf3d7 felület, #8a5300 tinta, #e6c97a vonal. Ez eddig hiányzott; a ROTA sárgája (#ffd21f) ezt pótolta rögtönözve.\n\nAMI VÁLTOZIK PRODUKTUMONKÉNT:\n· ROTA: színek a javítottakra, három betű, árnyék csak a lebegőn, táblázat rács nélkül.\n· Élő weboldal: színek a javítottakra (ez már a web-átadásban benne van), három betű.\n· Panaszkezelő: a kártyák 16-ra, a gombok és a csipeszek 8-ra, és visszakapja a lebegő árnyékot a menüre.",
+   "w": 600,
+   "x": 7600,
+   "y": 0
+  },
+  "webinfo": {
+   "fill": "green",
+   "page": "web",
+   "text": "A weboldal nem újratervezés — de a főoldalon egy szerkezeti változás történt, kérésre: a hero és az élő térkép egymás mellé került, a térkép régi helyén pedig a kereső és a hálózat állapota van.\n\nVáltozatlan: a három kártya, a hírsor, a lábléc.\n\nÖt dolog változik az egész oldalon: a három betű a szerepek szerint; minden szám a technikai betűre, egyenlő szélességű számjegyekkel; a zászlók helyett szöveges nyelvjelölés; a színek a márkakönyv pontos értékeire (a mostani #032f62 és #99ca44 helyett #122e60 és #a2c73b); a kis szakaszcímkék nagybetűs, ritkított technikai betűre.\n\nA „Starea rețelei” doboz tartalma példa, ezt jelzi az EXEMPLU · PÉLDA sor. Eldöntve 2026.09.27.: a hero színátmenete marad, ahogy van.",
+   "w": 760,
+   "x": 3520,
+   "y": 0
+  }
+ },
+ "order": [
+  "Zavar.dc.html",
+  "Helyreall.dc.html",
+  "Tereles.dc.html",
+  "MenetrendValt.dc.html",
+  "UnnepiMenetrend.dc.html",
+  "Jegyek.dc.html",
+  "Dokumentumok.dc.html",
+  "Hatarido.dc.html",
+  "Illem.dc.html",
+  "Hogyan.dc.html",
+  "Main.dc.html",
+  "Poszt.dc.html",
+  "Foto.dc.html",
+  "Kozerdek.dc.html",
+  "Helyesbites.dc.html",
+  "KaruszelBorito.dc.html",
+  "KaruszelLepes.dc.html",
+  "KaruszelTabla.dc.html",
+  "KaruszelZaro.dc.html",
+  "Portre.dc.html",
+  "Kulisszak.dc.html",
+  "Idezet.dc.html",
+  "Allas.dc.html",
+  "Unnep.dc.html",
+  "Adat.dc.html",
+  "AdatArany.dc.html",
+  "AdatSavok.dc.html",
+  "AdatValtozas.dc.html",
+  "AdatRangsor.dc.html",
+  "AllitasNegyzet.dc.html",
+  "AdatNegyzet.dc.html",
+  "Szelesvasznu.dc.html",
+  "Kijelzo.dc.html",
+  "Sztori.dc.html",
+  "StoriEmlekezteto.dc.html",
+  "StoriKerdes.dc.html",
+  "StoriLink.dc.html",
+  "ReelHook.dc.html",
+  "ReelFelirat.dc.html",
+  "ReelFeliratKet.dc.html",
+  "ReelFeliratBeszelo.dc.html",
+  "ReelBemutat.dc.html",
+  "ReelForras.dc.html",
+  "ReelOutro.dc.html",
+  "ReelOutroJelvenyB.dc.html",
+  "ReelSavterkep.dc.html",
+  "FBborito.dc.html",
+  "YTelonezet.dc.html",
+  "YTelonezetHU.dc.html",
+  "YTcsatorna.dc.html",
+  "FadeAllitas.dc.html",
+  "FadeFejlec.dc.html",
+  "FadeIdezet.dc.html",
+  "FadeAdat.dc.html",
+  "FadeNegyzet.dc.html",
+  "FadeSztori.dc.html",
+  "WebFooldalElotte.dc.html",
+  "WebFooldal.dc.html",
+  "WebFooldalTelefon.dc.html",
+  "LogoVegleges.dc.html",
+  "UiAudit.dc.html",
+  "UiSzintezis.dc.html",
+  "UiAlkalmazva.dc.html",
+  "UiGombok.dc.html",
+  "UiSotet.dc.html",
+  "SocMinta.dc.html",
+  "KonyvBorito.dc.html",
+  "KonyvTartalom.dc.html",
+  "KonyvAlapelvek.dc.html",
+  "KonyvJelveny.dc.html",
+  "KonyvSzinek.dc.html",
+  "KonyvAllapot.dc.html",
+  "KonyvBetuk.dc.html",
+  "KonyvBetumeret.dc.html",
+  "KonyvKetNyelv.dc.html",
+  "KonyvAtmenet.dc.html",
+  "KonyvMinta.dc.html",
+  "KonyvFelulet.dc.html",
+  "KonyvFoto.dc.html",
+  "KonyvSocial.dc.html",
+  "KonyvWeb.dc.html",
+  "KonyvHang.dc.html",
+  "KonyvAkadaly.dc.html",
+  "KonyvSotet.dc.html",
+  "KonyvZaro.dc.html",
+  "Logo2RO.dc.html",
+  "Logo2HU.dc.html",
+  "KonyvJelvenyNyelv.dc.html",
+  "FejlecRO.dc.html",
+  "FejlecHU.dc.html",
+  "FejlecKet.dc.html",
+  "FejlecAlairas.dc.html",
+  "Artboard-9z0j.dc.html",
+  "KimutatasFelev1.dc.html",
+  "KimutatasFelev2.dc.html",
+  "KimutatasHU.dc.html",
+  "KimutatasRO.dc.html",
+  "ReelHookAkadalyA.dc.html",
+  "ReelHookAkadalyB.dc.html",
+  "ReelCover.dc.html",
+  "LevelRovid.dc.html",
+  "LevelHosszu1.dc.html",
+  "LevelHosszu2.dc.html",
+  "LevelEgyoldalas.dc.html"
+ ],
+ "pages": [
+  {
+   "id": "social",
+   "name": "Social"
+  },
+  {
+   "id": "web",
+   "name": "Weboldal"
+  },
+  {
+   "id": "logo",
+   "name": "Logó"
+  },
+  {
+   "id": "ui",
+   "name": "Felület"
+  },
+  {
+   "id": "book",
+   "name": "Márkakönyv"
+  },
+  {
+   "id": "nyomtatvany",
+   "name": "Nyomtatvány"
+  },
+  {
+   "id": "page-a7id7o",
+   "name": "Page 7"
+  },
+  {
+   "id": "level",
+   "name": "Levél"
+  }
+ ],
+ "title": "Transport Local — social rendszer (saját másolat)"
+}

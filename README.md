@@ -149,7 +149,7 @@ The background pattern is not decoration: it says which family a sheet belongs t
 - 4 px base, 8 px rhythm: `space-1` … `space-9`. Side gutter `space-4` on phones, `space-5` on desktop.
 - **Screens:** 4 columns (phone), 8 (tablet), 12 (desktop, 1200 px content max). Touch targets `target-min` (48 px).
 - **A4 notice:** 15 mm margins, 6 columns, 5 mm gutter, 30 mm navy band with the reversed lockup; Romanian block, then Hungarian block; footer with phone, web and QR code. See *Service notice*.
-- **Letterhead — Existing:** 35 mm side margins, 49.5 mm header (p.21); body text moves from Minion Pro to Instrument Sans 10.5/15 pt ⚑ (a value set for the previous face; check it on a printed proof), ragged right instead of justified.
+- **Letterhead — Existing:** 35 mm side margins, 49.5 mm header (p.21); body text moves from Minion Pro to Instrument Sans 10.5/15 pt ⚑ (a value set for the previous face; check it on a printed proof), ragged right instead of justified. Working Excel templates (A4 portrait and landscape, with the first-page header and last-page footer macro): [`sablonok/levelpapir/`](sablonok/levelpapir/README.md); their open deviations from this section are listed there.
 - **Stop panels:** 5 mm base unit; white ground; content in the order *stop name → routes → next departures → timetable → help*.
 
 ## Corner radius — Decided (28 Sept 2026)

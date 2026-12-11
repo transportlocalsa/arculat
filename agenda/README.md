@@ -19,3 +19,8 @@ Ha a vásznon változik valami, ide is be kell hozni, és fordítva.
 - `elonezet/` — PNG előnézet.
 
 A PDF-ek a vászonról készültek (2026-12-11). Ha a vásznon változik valami, újra kell exportálni.
+
+## Hálózati térkép (első belső borító)
+2026-12-11-től valódi várostérképen: a vonalak a weboldal hálózati adataiból (`retea-v459.json`), az utcák az OpenStreetMapből (`marosvasarhely-terkep.json.gz`) jönnek. Újragenerálás: `terkep-generalo/gen.py` (a feliratok helye a `labels.json`-ban). Plaza M = az European Retail Park megálló környéke.
+
+A borító nyomdai sorrendben is megvan (`vektor/pdf/agenda-2027-borito-A|B-valtozat-4-oldal.pdf`): borító eleje, első belső borító (térkép), hátsó belső borító (járatlista), hátlap.

@@ -1,0 +1,226 @@
+[
+{
+"id": "658",
+"ro": "Intersecția Bărdeștiului",
+"hu": "Marosbárdosi útkereszteződés",
+"d": [
+9,
+-2
+]
+},
+{
+"id": "652",
+"ro": "Cetinei",
+"hu": "Vessző u.",
+"d": [
+9,
+-2
+]
+},
+{
+"id": "229",
+"ro": "Plopilor",
+"hu": "Jegenyesor u.",
+"d": [
+9,
+-2
+]
+},
+{
+"id": "10403",
+"ro": "Sângeorgiu de Mureș",
+"hu": "Marosszentgyörgy",
+"sub": 1,
+"d": [
+9,
+4
+]
+},
+{
+"id": "594",
+"ro": "Strandul <M>1</M> Mai",
+"hu": "Május <M>1</M>. strand",
+"d": [
+-10,
+-6
+],
+"a": "r"
+},
+{
+"id": "601",
+"ro": "Spitalul Județean",
+"hu": "Nagykórház",
+"d": [
+9,
+0
+]
+},
+{
+"id": "10506",
+"ro": "Poienița",
+"hu": "Marosagárd",
+"sub": 1,
+"a": "r",
+"at": [
+571,
+350
+]
+},
+{
+"id": "10503",
+"ro": "Livezeni",
+"hu": "Jedd",
+"sub": 1,
+"d": [
+-10,
+-12
+],
+"a": "r"
+},
+{
+"id": "544",
+"ro": "Dispecerat Livezeni",
+"hu": "Jeddi végállomás",
+"d": [
+9,
+6
+]
+},
+{
+"id": "523",
+"ro": "Shopping City",
+"d": [
+10,
+-2
+]
+},
+{
+"id": "511",
+"ro": "Sapientia",
+"d": [
+-8,
+24
+]
+},
+{
+"id": "10203",
+"ro": "Corunca",
+"hu": "Koronka",
+"sub": 1,
+"d": [
+9,
+6
+]
+},
+{
+"id": "522",
+"ro": "Belvedere",
+"d": [
+9,
+4
+]
+},
+{
+"id": "513",
+"ro": "Transport Local",
+"hu": "Közszállítási Vállalat",
+"d": [
+9,
+8
+]
+},
+{
+"id": "710",
+"ro": "Budiu Mic",
+"hu": "Hagymásbodon",
+"sub": 1,
+"d": [
+9,
+6
+]
+},
+{
+"id": "10604",
+"ro": "Vălureni",
+"hu": "Székelykakasd",
+"sub": 1,
+"d": [
+9,
+6
+]
+},
+{
+"id": "502",
+"ro": "Plaza M",
+"d": [
+9,
+6
+]
+},
+{
+"id": "10304",
+"ro": "Cristești",
+"hu": "Maroskeresztúr",
+"sub": 1,
+"at": [
+22,
+640
+]
+},
+{
+"id": "219",
+"ro": "Mureșeni Sat",
+"hu": "Meggyesfalva",
+"d": [
+9,
+4
+]
+},
+{
+"id": "232",
+"ro": "Rovinari",
+"hu": "Rovinari u.",
+"a": "r",
+"d": [
+-9,
+0
+]
+},
+{
+"id": "239",
+"ro": "Maurer",
+"a": "r",
+"d": [
+-9,
+8
+]
+},
+{
+"id": "10109",
+"ro": "Nazna",
+"hu": "Náznánfalva",
+"sub": 1,
+"d": [
+-24,
+26
+]
+},
+{
+"id": "565",
+"ro": "Piața Teatrului",
+"hu": "Színház tér",
+"d": [
+10,
+-12
+]
+},
+{
+"id": "563",
+"ro": "Piața Trandafirilor",
+"hu": "Rózsák tere",
+"d": [
+14,
+14
+]
+}
+]

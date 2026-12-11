@@ -1,6 +1,6 @@
 # Agendă A5 2027 – határidőnapló
 
-A 2027-es A5 határidőnapló tervei, a Design vászonról exportálva (2026-12-11).
+A 2027-es A5 határidőnapló tervei, a Design vászonról exportálva (2026-12-11), a betűhasználat a kézikönyv szerint javítva.
 
 - Élő vászon (a projekt saját másolata): https://claude.ai/artifact/K1mPhRfa8NFr48CS2Gmnoy
 - Eredeti vászon (2026-12-08): https://claude.ai/artifact/83gBmhGgryZZGDHyyYiQ8u

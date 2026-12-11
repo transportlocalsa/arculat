@@ -1,6 +1,6 @@
 # Calendar triptic 2027 – háromtömbös falinaptár
 
-A 2027-es háromtömbös falinaptár tervei, a Design vászonról exportálva (2026-12-11).
+A 2027-es háromtömbös falinaptár tervei, a Design vászonról exportálva (2026-12-11), a betűhasználat a kézikönyv szerint javítva.
 
 - Élő vászon (a projekt saját másolata): https://claude.ai/artifact/Fbf9fH5kxV17bBPZdzYMGe
 - Eredeti vászon (2026-12-08): https://claude.ai/artifact/TMW1uWhZT6hMWjKuAewdpJ

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<title>Săptămână</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;family=Reddit+Mono:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 559px; height: 794px; box-sizing: border-box; padding: 45px; background: #ffffff; display: flex; flex-direction: column; gap: 12px;">
+<div style="display: flex; justify-content: space-between; align-items: center; height: 44px; flex-shrink: 0;"><div style="font-family: 'Plus Jakarta Sans', Arial, sans-serif; font-weight: 700; font-size: 18px; line-height: 22px;"><div style="color: #122e60;">{{ro}}</div><div lang="hu" style="color: #44640d;">{{hu}}</div></div>
+<sc-if value="{{left}}" hint-placeholder-val="{{ true }}"><div style="display: flex; align-items: center; gap: 10px; text-align: right;"><div style="font-family: 'Instrument Sans', Arial, sans-serif; font-weight: 600; font-size: 13px; line-height: 17px;"><div style="color: #122e60;">Săptămâna</div><div lang="hu" style="color: #44640d;">Hét</div></div><div style="font-family: 'Reddit Mono', 'Courier New', monospace; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 28px; color: #122e60;">{{wk}}</div></div></sc-if></div>
+<sc-for list="{{days}}" as="d" hint-placeholder-count="3"><div><div style="display: flex; align-items: center; gap: 10px; height: 44px;"><div style="font-family: 'Reddit Mono', 'Courier New', monospace; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 28px; line-height: 40px; width: 52px; text-align: center; flex-shrink: 0; background: {{d.bg}}; color: #122e60;">{{d.n}}</div><div style="font-family: 'Instrument Sans', Arial, sans-serif; font-weight: 600; font-size: 15px; line-height: 19px;"><div style="color: #122e60;">{{d.ro}}</div><div lang="hu" style="color: #44640d;">{{d.hu}}</div></div><div style="flex-grow: 1; text-align: right;"><div style="font-family: 'Instrument Sans', Arial, sans-serif; font-weight: 600; font-size: 12px; line-height: 16px;"><div style="color: #122e60;">{{d.hr}}</div><div lang="hu" style="color: #44640d;">{{d.hh}}</div></div></div></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div></div></sc-for>
+<sc-if value="{{right}}" hint-placeholder-val="{{ false }}"><div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;"><sc-for list="{{we}}" as="d" hint-placeholder-count="2"><div><div style="display: flex; align-items: center; gap: 10px; height: 44px;"><div style="font-family: 'Reddit Mono', 'Courier New', monospace; font-variant-numeric: tabular-nums; font-weight: 700; font-size: 28px; line-height: 40px; width: 52px; text-align: center; flex-shrink: 0; background: {{d.bg}}; color: #122e60;">{{d.n}}</div><div style="font-family: 'Instrument Sans', Arial, sans-serif; font-weight: 600; font-size: 15px; line-height: 19px;"><div style="color: #122e60;">{{d.ro}}</div><div lang="hu" style="color: #44640d;">{{d.hu}}</div></div></div><div style="height: 36px; padding-top: 4px; box-sizing: border-box;"><div style="font-family: 'Instrument Sans', Arial, sans-serif; font-weight: 600; font-size: 12px; line-height: 16px;"><div style="color: #122e60;">{{d.hr}}</div><div lang="hu" style="color: #44640d;">{{d.hh}}</div></div></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div><div style="border-bottom: 1px solid #b9c3d3; height: 26px; box-sizing: border-box;"></div></div></sc-for></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"start": {"editor": "text", "default": "2027-01-04"}, "side": {"editor": "enum", "options": ["left", "right"], "default": "left"}, "$preview": {"width": 559, "height": 794}}'>
+class Component extends DCLogic {
+renderVals() {
+const RO = ['ianuarie','februarie','martie','aprilie','mai','iunie','iulie','august','septembrie','octombrie','noiembrie','decembrie'];
+const HU = ['január','február','március','április','május','június','július','augusztus','szeptember','október','november','december'];
+const DR = ['Luni','Marți','Miercuri','Joi','Vineri','Sâmbătă','Duminică'], DH = ['Hétfő','Kedd','Szerda','Csütörtök','Péntek','Szombat','Vasárnap'];
+const NY = [[1,2,'Anul Nou','Újév'],[6,6,'Boboteaza','Vízkereszt'],[7,7,'Sfântul Ioan Botezătorul','Keresztelő Szent János'],[24,24,'Ziua Unirii Principatelor Române','A román fejedelemségek egyesülése']];
+const XM = [[1,1,'Ziua Națională a României','Románia nemzeti ünnepe'],[25,26,'Crăciunul','Karácsony']];
+const AN = [[30,30,'Sfântul Andrei','Szent András']];
+const HOL = {
+'2026-11': AN, '2027-11': AN, '2026-12': XM, '2027-12': XM, '2027-1': NY, '2028-1': NY,
+'2027-3': [[26,26,'Vinerea Mare catolică și protestantă','Katolikus és protestáns nagypéntek'],[28,29,'Paștele catolic și protestant','Katolikus és protestáns húsvét']],
+'2027-4': [[30,30,'Vinerea Mare ortodoxă','Ortodox nagypéntek']],
+'2027-5': [[1,1,'Ziua Muncii','A munka ünnepe'],[2,3,'Paștele ortodox','Ortodox húsvét'],[16,17,'Rusaliile catolice și protestante','Katolikus és protestáns pünkösd']],
+'2027-6': [[1,1,'Ziua Copilului','Gyermeknap'],[20,21,'Rusaliile ortodoxe','Ortodox pünkösd']],
+'2027-8': [[15,15,'Adormirea Maicii Domnului','Nagyboldogasszony']]
+};
+const right = this.props.side === 'right', p = String(this.props.start ?? '2027-01-04').split('-').map(Number);
+const at = (i) => new Date(Date.UTC(p[0], p[1] - 1, p[2] + i));
+const mk = (i) => {
+const d = at(i), m = d.getUTCMonth(), n = d.getUTCDate();
+const h = (HOL[d.getUTCFullYear() + '-' + (m + 1)] || []).find((x) => n >= x[0] && n <= x[1]);
+return { n: String(n), ro: DR[i], hu: DH[i], bg: h ? '#a2c73b' : '#e8edf5', hr: h ? h[2] : '', hh: h ? h[3] : '' };
+};
+const a = at(right ? 3 : 0).getUTCMonth(), b = at(right ? 6 : 2).getUTCMonth();
+const j = (L) => L[a][0].toUpperCase() + L[a].slice(1) + (a === b ? '' : ' – ' + L[b]);
+const th = at(3), wk = Math.floor((th - Date.UTC(th.getUTCFullYear(), 0, 1)) / 86400000 / 7) + 1;
+return { ro: j(RO), hu: j(HU), wk: String(wk).padStart(2, '0'), left: !right, right, days: right ? [mk(3), mk(4)] : [mk(0), mk(1), mk(2)], we: [mk(5), mk(6)] };
+}
+}
+</script>
+</body>
+</html>

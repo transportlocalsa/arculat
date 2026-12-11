@@ -1,0 +1,14 @@
+# Agendă A5 2027 – határidőnapló
+
+A 2027-es A5 határidőnapló tervei, a Design vászonról exportálva (2026-12-11).
+
+- Élő vászon (a projekt saját másolata): https://claude.ai/artifact/K1mPhRfa8NFr48CS2Gmnoy
+- Eredeti vászon (2026-12-08): https://claude.ai/artifact/83gBmhGgryZZGDHyyYiQ8u
+
+## Fájlok (oldalak szerint)
+- Borító: `Main.dc.html` (A borító – az év mint buszvonal), `SpateA.dc.html` (A hátlap), `CopertaB.dc.html` (B borító – a falinaptár párja), `SpateB.dc.html` (B hátlap).
+- Belső borító: `HartaLinii.dc.html` (hálózat), `ListaLinii.dc.html` (járatlista).
+- Belső oldalak: `Date.dc.html` (személyes adatok), `An.dc.html` (éves naptár), `Sarbatori.dc.html` (ünnepnapok), `Notite.dc.html` (jegyzetek), `Saptamana.dc.html` + `S01dr.dc.html` (1. hét), `S53st.dc.html` + `S53dr.dc.html` (53. hét).
+- `canvas.json` — a vászon tartalomjegyzéke; `ds/transportlocal/tokens.json` — a Design System tokenjei.
+
+Ha a vásznon változik valami, ide is be kell hozni, és fordítva.

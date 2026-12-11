@@ -8,6 +8,7 @@ Ez a repó a Transport Local arculati kézikönyvének egyetlen forrása. A nég
 - `tokens.json`, `design-system.json`, `typography-metrics.md` — színek, betűk, méretek gépi formában.
 - `components/` — komponensenként leírás (README.md) és minta (preview.html).
 - `social/`, `strategy/` — közösségi média és arculati stratégia.
+- `naptar/`, `agenda/` — a 2027-es falinaptár és A5 határidőnapló vásznainak exportja (élő vászon linkje a mappa README-jében).
 - `logok/` — a platformokon használt logók és ikonok (a Pilot `public/arculat` mappájából).
 
 Az élő, kattintható változat: https://claude.ai/artifact/E736PxwSb9ZzS81MZJM7rY (Design System). Ha ott változik valami, ide is be kell hozni, és fordítva.
